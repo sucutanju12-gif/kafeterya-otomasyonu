@@ -2,7 +2,7 @@
 
 Python, ilişkisel SQLite veritabanı (`FOREIGN KEY`, `INNER JOIN`, atomik transaction), Pandas, Plotly ve Streamlit kullanılarak geliştirilmiş; anlık adisyon/sepet yönetimi, otomatik stok düşümü, kritik stok uyarıları ve Z-raporu analizi sunan web tabanlı kasa (POS) uygulaması.
 
-🔗 **Canlı Demo:** [Uygulamayı Tarayıcıda Aç](https://kafeterya-otomasyonu.streamlit.app/.streamlit.app)
+🔗 **Canlı Demo:** [Uygulamayı Tarayıcıda Aç](https://kafeterya-otomasyonu.streamlit.app)
 
 ---
 
