@@ -15,6 +15,10 @@ Python, ilişkisel SQLite veritabanı (`FOREIGN KEY`, `INNER JOIN`, atomik trans
 * **Z-Raporu ve İnteraktif Analitik Panel:** Ödeme tipi ve masaya göre filtrelenebilir satış geçmişi, Excel uyumlu (`utf-8-sig`) CSV dışa aktarma, Plotly ile en çok ciro getiren ürünler, kategori bazlı ciro/kâr karşılaştırması ve ödeme tipi dağılımı grafikleri.
 * **Tek Tıkla Demo Modu:** Örnek kafe menüsü, kritik stok senaryoları ve geçmiş satış kayıtlarını tek butonla yükleme ve onaylı sıfırlama.
 
+## 🤖 Geliştirme Süreci ve Yapay Zekâ Kullanımı
+
+Bu proje, **yapay zekâ destekli geliştirme (AI-assisted development)** yaklaşımıyla oluşturulmuştur. Geliştirme sürecinde yapay zekâ araçlarından kod taslakları, hata ayıklama (debugging) ve mimari değerlendirme konularında destek alınmış; veritabanı şemasının kurgulanması, iş kurallarının yerel ortamda test edilmesi, arayüz iyileştirmeleri, Git/GitHub sürüm yönetimi ve Streamlit Community Cloud üzerinde canlıya alma süreçleri tarafımdan yürütülmüştür.
+
 ---
 
 ##  Proje Mimarisi
@@ -37,4 +41,6 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py
+
+
 
